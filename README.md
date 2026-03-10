@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Eze14Mu!
+# 👋 Hi there, I'm Zenvyrex!
 
 Welcome to my GitHub profile! I'm a passionate software developer who thrives on building impactful, open-source solutions.
 
@@ -6,40 +6,23 @@ Welcome to my GitHub profile! I'm a passionate software developer who thrives on
 
 ## 🧠 About Me
 
-- 💻 Enthusiastic full-stack developer with a strong foundation in software engineering.
+- 💻 Enthusiastic developer learning to do a minecraft mod.
 - 🚀 Passionate about creating clean, scalable, and high-performance applications.
-- 🌐 Exploring the worlds of **web development**, **cloud computing**, and **AI/ML**.
-- 📚 Lifelong learner committed to staying on top of modern tech trends.
+- 🌐 Exploring the worlds of **web development**, **cloud computing**.
+- 📚 learner committed to staying on top of discord scammer and helping people get there stuff back aka im doing this soon.
 
 ---
-
-## 🛠️ Tech Stack
 
 ### 💬 Languages
-`JavaScript` · `Python` · `Java` · `C++`
+`JavaScript` · `html` · `Java` · `Jar`· `Css`
 
-### 🧱 Frameworks & Libraries
-`React` · `Node.js` · `Django` · `Spring Boot`
-
-### 🗄️ Databases
-`MySQL` · `PostgreSQL` · `MongoDB`
+### 🧱 Libraries
+`Node.js`
 
 ### ⚙️ DevOps & Tools
-`Git` · `Docker` · `Kubernetes` · `Jenkins`
+`Git` · `Docker`
 
 ---
-
-## 🚧 Projects
-
-### 🔹 [Project Name](https://github.com/Eze14Mu/project-name)
-> A brief description of the project.  
-🛠 **Tech Stack:** Node.js, MongoDB, Express  
-✨ **Key Features:** Real-time API, Authentication, Dashboard UI
-
-### 🔹 [Another Project](https://github.com/Eze14Mu/another-project)
-> A brief description of the project.  
-🛠 **Tech Stack:** React, Firebase, Tailwind CSS  
-✨ **Key Features:** Responsive design, Live search, CRUD operations
 
 > 💡 *More projects in my repositories section!*
 
@@ -48,7 +31,7 @@ Welcome to my GitHub profile! I'm a passionate software developer who thrives on
 ## 📬 Get in Touch
 
 - 📧 Email: [gsaedegamer@gmail.com](mailto:gsaedegamer@gmail.com)  
-- 💬 Discord: `warden___gamer`
+- 💬 Discord: `shadow_warden_craft`
 
 ---
 
