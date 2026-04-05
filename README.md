@@ -38,9 +38,9 @@ Welcome to my GitHub profile! I'm a passionate software developer who thrives on
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eze14Mu&show_icons=true&theme=radical" alt="Eze14Mu's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Zenvyrex&show_icons=true&theme=radical" alt="Eze14Mu's GitHub stats" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eze14Mu&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zenvyrex&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ---
