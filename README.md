@@ -38,9 +38,6 @@ I'm a software developer focused on Java, Minecraft modding, Discord communities
   <img src="https://streak-stats.demolab.com?user=Eze14Mu&theme=radical&hide_border=true&cache_seconds=1800" alt="Eze14Mu's contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Eze14Mu&theme=radical&no-bg=true&no-frame=true&margin-w=10&row=1&column=6" alt="Eze14Mu's GitHub trophies" />
-</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Eze14Mu&theme=radical&utcOffset=0" alt="Eze14Mu's productive time" />
