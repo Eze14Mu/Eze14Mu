@@ -1,12 +1,13 @@
 # Hi, I'm Zenvyrex 👋
 
-I'm a software developer learning to build Minecraft mods and practical tools for the web.
+I'm a software developer focused on Java, Minecraft modding, Discord communities, and practical tools for the web.
 
 ## About Me
 
-- 🧱 Currently learning Java and mod development
-- 🌐 Exploring web development and cloud technologies
-- 🛡️ Interested in Discord scam awareness and helping people report and recover from scams
+- 🧱 Learning Java and Minecraft mod development
+- 🌐 Building websites with HTML, CSS, JavaScript, and Node.js
+- ☁️ Exploring Docker and cloud technologies
+- 🛡️ Interested in Discord scam awareness, reporting, and recovery
 - 🤝 Open to learning, collaboration, and community projects
 
 ## Tech Stack
@@ -24,15 +25,18 @@ I'm a software developer learning to build Minecraft mods and practical tools fo
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## Featured Repositories
+## Featured Projects
 
-Explore my pinned repositories to see what I'm currently building.
+- **[Minecraft SMP Finder](https://github.com/Eze14Mu/minecraft_smp_finder)** — A tool for finding Minecraft SMP servers.
+- **[Artemis SMP Website](https://github.com/Eze14Mu/Artemis-SMP-website-project-)** — A website created for a Minecraft server community.
+- **[Portfolio](https://github.com/Eze14Mu/portfolio)** — My personal web portfolio and projects showcase.
+- **[Transcriptbot](https://github.com/Eze14Mu/Transcriptbot)** — A Discord transcript bot project.
 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eze14Mu&show_icons=true&theme=radical&hide_border=true" alt="Zenvyrex's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eze14Mu&layout=compact&theme=radical&hide_border=true" alt="Zenvyrex's most-used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Eze14Mu&show_icons=true&rank_icon=github&theme=radical&hide_border=true&cache_seconds=86400" alt="Eze14Mu's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eze14Mu&layout=compact&theme=radical&hide_border=true&cache_seconds=86400" alt="Eze14Mu's most-used languages" />
 </p>
 
 ## Connect
