@@ -21,7 +21,7 @@ I'm a software developer focused on Java, Minecraft modding, Discord communities
 
 **Tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotdotdot?logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
