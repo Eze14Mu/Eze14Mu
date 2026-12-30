@@ -1,48 +1,41 @@
-# 👋 Hi there, I'm Zenvyrex!
+# Hi, I'm Zenvyrex 👋
 
-Welcome to my GitHub profile! I'm a passionate software developer who thrives on building impactful, open-source solutions.
+I'm a software developer learning to build Minecraft mods and practical tools for the web.
 
----
+## About Me
 
-## 🧠 About Me
+- 🧱 Currently learning Java and mod development
+- 🌐 Exploring web development and cloud technologies
+- 🛡️ Interested in Discord scam awareness and helping people report and recover from scams
+- 🤝 Open to learning, collaboration, and community projects
 
-- 💻 Enthusiastic developer learning to do a minecraft mod.
-- 🚀 Passionate about creating clean, scalable, and high-performance applications.
-- 🌐 Exploring the worlds of **web development**, **cloud computing**.
-- 📚 learner committed to staying on top of discord scammer and helping people get there stuff back aka im doing this soon.
+## Tech Stack
 
----
+**Languages**
 
-### 💬 Languages
-`JavaScript` · `html` · `Java` · `Jar`· `Css`
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
-### 🧱 Libraries
-`Node.js`
+**Tools**
 
-### ⚙️ DevOps & Tools
-`Git` · `Docker`
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
----
+## Featured Repositories
 
-> 💡 *More projects in my repositories section!*
+Explore my pinned repositories to see what I'm currently building.
 
----
-
-## 📬 Get in Touch
-
-- 📧 Email: [gsaedegamer@gmail.com](mailto:gsaedegamer@gmail.com)  
-- 💬 Discord: `shadow_warden_craft`
-
----
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eze14Mu&show_icons=true&theme=radical" alt="Eze14Mu's GitHub stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eze14Mu&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Eze14Mu&show_icons=true&theme=radical&hide_border=true" alt="Zenvyrex's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eze14Mu&layout=compact&theme=radical&hide_border=true" alt="Zenvyrex's most-used languages" />
 </p>
 
----
+## Connect
 
-Thanks for stopping by! Feel free to explore my repositories and reach out if you're interested in collaborating on exciting tech projects!
+- 📧 Email: [gsaedegamer@gmail.com](mailto:gsaedegamer@gmail.com)
+- 💬 Discord: `shadow_warden_craft`
