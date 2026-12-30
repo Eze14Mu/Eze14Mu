@@ -35,11 +35,6 @@ I'm a software developer focused on Java, Minecraft modding, Discord communities
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eze14Mu&show_icons=true&rank_icon=github&include_all_commits=true&theme=radical&hide_border=true&cache_seconds=1800" alt="Eze14Mu's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eze14Mu&layout=compact&langs_count=10&theme=radical&hide_border=true&cache_seconds=1800" alt="Eze14Mu's most-used languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Eze14Mu&theme=radical&hide_border=true&cache_seconds=1800" alt="Eze14Mu's contribution streak" />
 </p>
 
